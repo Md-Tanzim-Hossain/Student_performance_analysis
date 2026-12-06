@@ -1,0 +1,15 @@
+# Pinned software environment. Python 3.10+ recommended (record the exact version in run_manifest.json).
+# lightgbm is pinned as in the code. Replace the remaining lower bounds with the EXACT versions of your archived run:
+#   python tools/pin_requirements.py results/results_uci_portugal_v7/run_manifest.json   (rewrites this file with ==)
+lightgbm==4.7.0
+shap>=0.44
+xgboost>=2.0
+catboost>=1.2
+scikit-learn>=1.3
+scipy>=1.11
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+torch>=2.1
+jupyter
+nbconvert
